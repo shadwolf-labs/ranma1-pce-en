@@ -3,6 +3,8 @@
 English fan translation of *Ranma ½* (らんま½, NCS / Masaya, NSCD 0004) by shadwolf-labs. Version 1.0.
 The other two Ranma ½ PC Engine games have their own repositories: [ranma2-pce-en](https://github.com/shadwolf-labs/ranma2-pce-en) (Toraware no Hanayome) and [ranma3-pce-en](https://github.com/shadwolf-labs/ranma3-pce-en) (Datou, Ganso Musabetsu Kakutou-ryuu!).
 
+**Also known as:** Ranma 1/2. **Platform:** PC Engine CD (TurboGrafx-CD / TurboGrafx-16 CD).
+
 ![](screenshots/01_title.png)
 
 | | | |
